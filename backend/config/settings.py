@@ -40,10 +40,22 @@ INSTALLED_APPS = [
         # Third-party apps
     'rest_framework',
     'django_filters',
+        'drf_spectacular',
 
     # Custom apps
     'restaurants',
 ]
+
+REST_FRAMEWORK = {
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
+
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'Digital Menu API',
+    'DESCRIPTION': 'API documentation for the Digital Menu application.',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': False,
+}
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
