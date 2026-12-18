@@ -27,7 +27,7 @@ const CommonInput: React.FC<CommonInputProps> = ({
   return (
     <div className="mb-4">
       <label htmlFor={name} className="block mb-1 font-medium">
-        {label}
+        {label}Jay shree Krishna
         {required && <span className="text-red-500"> *</span>}
       </label>
 
